@@ -140,7 +140,7 @@ class RoleplayTest extends TestCase
 
         $outside = $this->call('POST', '/api/rp/encounters/8/join', 3, ['characterId' => 2]);
         $this->assertSame(422, $outside->getStatusCode());
-        $this->assertStringContainsString('ernestdefoe-roleplay.api.not_rp_discussion', (string) $outside->getBody(), 'The translated reason (the test catalogue leaves it untranslated)');
+        $this->assertSame($this->trans('not_rp_discussion'), json_decode((string) $outside->getBody(), true)['errors'][0]['detail'], 'The translated reason');
         $this->assertSame(0, $this->database()->table('rp_combatants')->where('encounter_id', 8)->count());
 
         $inside = $this->call('POST', '/api/rp/encounters/7/join', 3, ['characterId' => 2]);
@@ -156,7 +156,7 @@ class RoleplayTest extends TestCase
 
         $outside = $reply(3, 1);
         $this->assertSame(422, $outside->getStatusCode());
-        $this->assertStringContainsString('ernestdefoe-roleplay.api.not_rp_discussion', (string) $outside->getBody(), 'The translated reason (the test catalogue leaves it untranslated)');
+        $this->assertSame($this->trans('not_rp_discussion'), json_decode((string) $outside->getBody(), true)['errors'][0]['detail'], 'The translated reason');
         $this->assertSame(0, $this->database()->table('rp_post_character')->count());
         $this->assertSame(0, (int) $this->database()->table('rp_characters')->where('id', 1)->value('post_count'));
 
@@ -333,5 +333,11 @@ class RoleplayTest extends TestCase
         $this->assertSame(200, $response->getStatusCode());
         $names = array_map(fn ($p) => $p['attributes']['rpCharacter']['name'] ?? null, $this->data($response));
         $this->assertSame(['Bram', 'Aria', 'Bram', 'Aria', 'Bram', 'Aria', 'Bram', 'Aria'], $names);
+    }
+
+    /** A message as the forum renders it: the raw key on Flarum 2.0 (no strings loaded in tests), the English sentence on 2.x (default-language fallback). */
+    private function trans(string $key, array $params = []): string
+    {
+        return $this->app()->getContainer()->make('translator')->trans('ernestdefoe-roleplay.api.'.$key, $params);
     }
 }
