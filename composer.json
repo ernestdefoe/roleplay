@@ -63,7 +63,8 @@
     "repositories": [
         {
             "type": "vcs",
-            "url": "https://github.com/flarum/deck"
+            "url": "https://github.com/flarum/deck",
+            "no-api": true
         }
     ]
 }
