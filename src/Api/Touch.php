@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Roleplay\Api;
+namespace ErnestDefoe\Roleplay\Api;
 
-use Ernestdefoe\Roleplay\Models\Encounter;
+use ErnestDefoe\Roleplay\Models\Encounter;
 use Illuminate\Contracts\Container\Container;
 
 /**

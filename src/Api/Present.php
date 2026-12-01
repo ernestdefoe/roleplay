@@ -1,12 +1,12 @@
 <?php
 
-namespace Ernestdefoe\Roleplay\Api;
+namespace ErnestDefoe\Roleplay\Api;
 
-use Ernestdefoe\Roleplay\Game;
-use Ernestdefoe\Roleplay\Models\Card;
-use Ernestdefoe\Roleplay\Models\Character;
-use Ernestdefoe\Roleplay\Models\Combatant;
-use Ernestdefoe\Roleplay\Models\Encounter;
+use ErnestDefoe\Roleplay\Game;
+use ErnestDefoe\Roleplay\Models\Card;
+use ErnestDefoe\Roleplay\Models\Character;
+use ErnestDefoe\Roleplay\Models\Combatant;
+use ErnestDefoe\Roleplay\Models\Encounter;
 use Flarum\User\User;
 
 /** Shapes models into the plain JSON the forum frontend consumes. */

@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Roleplay\Api;
+namespace ErnestDefoe\Roleplay\Api;
 
-use Ernestdefoe\Roleplay\Game;
-use Ernestdefoe\Roleplay\Models\Encounter;
+use ErnestDefoe\Roleplay\Game;
+use ErnestDefoe\Roleplay\Models\Encounter;
 use Flarum\Api\JsonApi;
 use Flarum\Api\Resource\PostResource;
 use Flarum\Discussion\Discussion;

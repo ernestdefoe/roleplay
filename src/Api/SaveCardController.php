@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Roleplay\Api;
+namespace ErnestDefoe\Roleplay\Api;
 
-use Ernestdefoe\Roleplay\Game;
-use Ernestdefoe\Roleplay\Models\Card;
+use ErnestDefoe\Roleplay\Game;
+use ErnestDefoe\Roleplay\Models\Card;
 use Flarum\Foundation\ValidationException;
 use Flarum\Http\RequestUtil;
 use Flarum\Locale\TranslatorInterface;

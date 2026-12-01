@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Roleplay\Api;
+namespace ErnestDefoe\Roleplay\Api;
 
-use Ernestdefoe\Roleplay\Models\Encounter;
+use ErnestDefoe\Roleplay\Models\Encounter;
 use Flarum\Discussion\Discussion;
 use Flarum\Http\RequestUtil;
 use Illuminate\Support\Arr;
@@ -30,7 +30,7 @@ class CreateEncounterController implements RequestHandlerInterface
         $discussion = Discussion::whereVisibleTo($actor)->findOrFail($discussionId);
 
         // Encounters only run where role-play is enabled (admin-configured tags).
-        $actor->assertPermission(\Ernestdefoe\Roleplay\RpGate::isRpDiscussion($discussion));
+        $actor->assertPermission(\ErnestDefoe\Roleplay\RpGate::isRpDiscussion($discussion));
 
         // Running a fight ends with a recap posted in the thread, so the GM
         // must be allowed to reply there (not locked, not read-only).

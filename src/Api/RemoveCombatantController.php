@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Roleplay\Api;
+namespace ErnestDefoe\Roleplay\Api;
 
-use Ernestdefoe\Roleplay\Game;
-use Ernestdefoe\Roleplay\Models\Combatant;
+use ErnestDefoe\Roleplay\Game;
+use ErnestDefoe\Roleplay\Models\Combatant;
 use Flarum\Http\RequestUtil;
 use Illuminate\Support\Arr;
 use Laminas\Diactoros\Response\EmptyResponse;

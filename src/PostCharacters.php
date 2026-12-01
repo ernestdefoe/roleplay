@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Roleplay;
+namespace ErnestDefoe\Roleplay;
 
 use Closure;
 use Flarum\Post\Post;

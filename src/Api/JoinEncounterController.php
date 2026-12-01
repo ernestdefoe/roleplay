@@ -1,12 +1,12 @@
 <?php
 
-namespace Ernestdefoe\Roleplay\Api;
+namespace ErnestDefoe\Roleplay\Api;
 
-use Ernestdefoe\Roleplay\Models\Character;
-use Ernestdefoe\Roleplay\Models\Combatant;
-use Ernestdefoe\Roleplay\Models\Encounter;
-use Ernestdefoe\Roleplay\Models\Sheet;
-use Ernestdefoe\Roleplay\RpGate;
+use ErnestDefoe\Roleplay\Models\Character;
+use ErnestDefoe\Roleplay\Models\Combatant;
+use ErnestDefoe\Roleplay\Models\Encounter;
+use ErnestDefoe\Roleplay\Models\Sheet;
+use ErnestDefoe\Roleplay\RpGate;
 use Flarum\Foundation\ValidationException;
 use Flarum\Http\RequestUtil;
 use Flarum\Locale\TranslatorInterface;

@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Roleplay;
+namespace ErnestDefoe\Roleplay;
 
-use Ernestdefoe\Roleplay\Models\Card;
-use Ernestdefoe\Roleplay\Models\Combatant;
-use Ernestdefoe\Roleplay\Models\Encounter;
+use ErnestDefoe\Roleplay\Models\Card;
+use ErnestDefoe\Roleplay\Models\Combatant;
+use ErnestDefoe\Roleplay\Models\Encounter;
 
 /**
  * The tactical-game engine: dice evaluation, card-play resolution and encounter

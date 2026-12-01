@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Roleplay\Api\Resource;
+namespace ErnestDefoe\Roleplay\Api\Resource;
 
-use Ernestdefoe\Roleplay\Models\Character;
+use ErnestDefoe\Roleplay\Models\Character;
 use Flarum\Api\Resource\AbstractDatabaseResource;
 use Flarum\Api\Schema;
 use Illuminate\Database\Eloquent\Builder;

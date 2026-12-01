@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Roleplay\Api;
+namespace ErnestDefoe\Roleplay\Api;
 
 /** Small input-coercion helpers shared across the role-play controllers. */
 class Input

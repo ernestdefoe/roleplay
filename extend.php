@@ -7,11 +7,11 @@
  */
 
 use Carbon\Carbon;
-use Ernestdefoe\Roleplay\Api;
-use Ernestdefoe\Roleplay\Forum\RedirectOldDeckPath;
-use Ernestdefoe\Roleplay\Models;
-use Ernestdefoe\Roleplay\PostCharacters;
-use Ernestdefoe\Roleplay\RpGate;
+use ErnestDefoe\Roleplay\Api;
+use ErnestDefoe\Roleplay\Forum\RedirectOldDeckPath;
+use ErnestDefoe\Roleplay\Models;
+use ErnestDefoe\Roleplay\PostCharacters;
+use ErnestDefoe\Roleplay\RpGate;
 use Flarum\Api\Resource\PostResource;
 use Flarum\Api\Schema;
 use Flarum\Extend;

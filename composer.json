@@ -18,12 +18,13 @@
     ],
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Roleplay\\": "src/"
-        }
+            "ErnestDefoe\\Roleplay\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Roleplay\\Tests\\": "tests/"
+            "ErnestDefoe\\Roleplay\\Tests\\": "tests/"
         }
     },
     "extra": {

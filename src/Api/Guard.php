@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Roleplay\Api;
+namespace ErnestDefoe\Roleplay\Api;
 
 use Flarum\Discussion\Discussion;
 use Flarum\User\User;

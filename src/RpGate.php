@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Roleplay;
+namespace ErnestDefoe\Roleplay;
 
 use Flarum\Discussion\Discussion;
 use Flarum\Settings\SettingsRepositoryInterface;

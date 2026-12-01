@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Roleplay\Tests\integration\api;
+namespace ErnestDefoe\Roleplay\Tests\integration\api;
 
 use Flarum\Http\RouteCollection;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;

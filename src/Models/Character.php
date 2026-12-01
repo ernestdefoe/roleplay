@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Roleplay\Models;
+namespace ErnestDefoe\Roleplay\Models;
 
 use Flarum\Database\AbstractModel;
 use Flarum\User\User;

@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Roleplay\Forum;
+namespace ErnestDefoe\Roleplay\Forum;
 
 use Flarum\Http\UrlGenerator;
 use Laminas\Diactoros\Response\RedirectResponse;
