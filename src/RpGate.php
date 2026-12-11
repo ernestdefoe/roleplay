@@ -32,12 +32,17 @@ class RpGate
             return $discussion->getRelation('tags')->whereIn('slug', $slugs)->isNotEmpty();
         }
 
+        // flarum/tags is optional: without it, configured tags match nothing.
+        if (! class_exists(\Flarum\Tags\Tag::class)) {
+            return false;
+        }
+
         try {
             // The relation flarum/tags adds to Discussion, spelled out: it is
             // registered at runtime, so nothing else can type-check the call.
             return $discussion->belongsToMany(\Flarum\Tags\Tag::class, 'discussion_tag')->whereIn('slug', $slugs)->exists();
         } catch (\Throwable) {
-            // flarum/tags not installed but tags configured → nothing qualifies.
+            // Tags installed but its table unreadable (mid-migration): nothing qualifies.
             return false;
         }
     }

@@ -20,7 +20,9 @@
         "psr-4": {
             "ErnestDefoe\\Roleplay\\": "src/"
         },
-        "files": ["compat.php"]
+        "files": [
+            "compat.php"
+        ]
     },
     "autoload-dev": {
         "psr-4": {
@@ -35,7 +37,11 @@
                 "name": "fas fa-dragon",
                 "backgroundColor": "#4c1d95",
                 "color": "#fff"
-            }
+            },
+            "optional-dependencies": [
+                "flarum/tags",
+                "flarum/deck"
+            ]
         }
     },
     "require-dev": {
@@ -44,6 +50,10 @@
         "flarum/tags": "^2.0",
         "pusher/pusher-php-server": "^7.2",
         "flarum/deck": "^2.0"
+    },
+    "suggest": {
+        "flarum/tags": "Limit role-play to discussions with chosen tags",
+        "flarum/deck": "Takes over /deck; Role-Play then leaves the old /deck redirect off"
     },
     "scripts": {
         "test": [
