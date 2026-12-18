@@ -45,7 +45,8 @@ export default function composerPicker() {
     const options: Record<string, string> = {
       '': app.translator.trans('ernestdefoe-roleplay.forum.as_yourself') as any,
     };
-    cache.forEach((c) => (options[String(c.id)] = c.name));
+    // String keys ("c12"): JS lists integer-like keys first, which would push "Yourself" to the bottom.
+    cache.forEach((c) => (options['c' + c.id] = c.name));
 
     items.add(
       'rp-character',
@@ -53,13 +54,14 @@ export default function composerPicker() {
         m('i.icon.fas.fa-masks-theater'),
         Select.component({
           options,
-          value: this.rpCharacterId ? String(this.rpCharacterId) : '',
+          value: this.rpCharacterId ? 'c' + this.rpCharacterId : '',
           onchange: (v: string) => {
-            this.rpCharacterId = v ? parseInt(v, 10) : null;
+            this.rpCharacterId = v ? parseInt(v.slice(1), 10) : null;
           },
         }),
       ]),
-      10
+      // Below core's title (0): phones lift the first header item into the top bar, and a reply's title must be it.
+      -10
     );
   });
 
